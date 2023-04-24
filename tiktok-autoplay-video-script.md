@@ -2,8 +2,9 @@ Welcome to the autoplay-tiktok wiki!
 Use this script, you can autoplay video in tiktok or 抖音.
 
 ## How to use?
-1. Open your browser and enter the console.
-2. Copy the code below and paste it at the bottom of the console and press Enter.
+1. Open the browser to log in to tiktok, and enter a video page (this page can use the keyboard up and down arrows to switch videos)
+2. Enter the console (Chrome way is Ctrl+i)
+3. Copy the code below and paste it at the bottom of the console and press Enter.
 ```js
 function nextVideo(min,max,btnEl,infoNode,count,ut) {
 	const time=parseFloat((Math.random() * (max - min + 1) + min).toFixed(4));
